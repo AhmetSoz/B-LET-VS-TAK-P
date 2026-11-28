@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1000,
+    "reviews": 998,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -67,7 +67,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 619,
+    "reviews": 617,
     "sessions": {}
    },
    "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
@@ -91,7 +91,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 688,
+    "reviews": 687,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -115,7 +115,7 @@
     "name": "Kahvaltıya Kalsana",
     "page": "https://biletinial.com/tr-tr/tiyatro/kahvaltiya-kalsana?cinemaBranchId=4223",
     "rating": 3.9,
-    "reviews": 603,
+    "reviews": 604,
     "sessions": {}
    },
    "tiyatro/kopek-kalbi-ibb": {
@@ -196,14 +196,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/tartuffe-ibb?cinemaBranchId=4223",
     "rating": 4.8,
     "reviews": 1047,
-    "sessions": {}
-   },
-   "tiyatro/xewna-seveke-havine": {
-    "genre": "Komedi",
-    "name": "Xewna Şeveke Havînê",
-    "page": "https://biletinial.com/tr-tr/tiyatro/xewna-seveke-havine?cinemaBranchId=4223",
-    "rating": 4.8,
-    "reviews": 76,
     "sessions": {}
    },
    "tiyatro/yasamak-mi-olmek-mi-ibb": {
@@ -298,7 +290,7 @@
     "name": "İnziva",
     "page": "https://biletinial.com/tr-tr/tiyatro/inziva-lavean-sanat?cinemaBranchId=40264",
     "rating": 4.8,
-    "reviews": 42,
+    "reviews": 44,
     "sessions": {}
    },
    "tiyatro/kutular": {
