@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-11-28",
- "digest_last": "2026-11-28 akşam",
+ "burs_last": "2026-11-29",
+ "digest_last": "2026-11-29 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 998,
+    "reviews": 1011,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -35,7 +35,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1144,
+    "reviews": 1154,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -67,7 +67,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 617,
+    "reviews": 626,
     "sessions": {}
    },
    "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
@@ -91,7 +91,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 687,
+    "reviews": 694,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -131,7 +131,7 @@
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
     "rating": 4.0,
-    "reviews": 28,
+    "reviews": 41,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -203,7 +203,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 982,
+    "reviews": 994,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
@@ -306,7 +306,7 @@
     "name": "Ödenmeyecek Ödemiyoruz!",
     "page": "https://biletinial.com/tr-tr/tiyatro/odenmeyecek-odemiyoruz-fskhne?cinemaBranchId=40264",
     "rating": 4.7,
-    "reviews": 145,
+    "reviews": 153,
     "sessions": {}
    },
    "tiyatro/sen-ne-guzeldin-askimizin-sehri": {
