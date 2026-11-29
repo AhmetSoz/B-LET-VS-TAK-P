@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-11-29",
- "digest_last": "2026-11-29 sabah",
+ "digest_last": "2026-11-29 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1012,
+    "reviews": 1040,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -35,7 +35,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1154,
+    "reviews": 1172,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -67,7 +67,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 626,
+    "reviews": 645,
     "sessions": {}
    },
    "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
@@ -83,7 +83,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1139,
+    "reviews": 1141,
     "sessions": {}
    },
    "tiyatro/ikinci-perdenin-basi-ibb": {
@@ -91,7 +91,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 694,
+    "reviews": 705,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -123,15 +123,15 @@
     "name": "Köpek Kalbi",
     "page": "https://biletinial.com/tr-tr/tiyatro/kopek-kalbi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 952,
+    "reviews": 954,
     "sessions": {}
    },
    "tiyatro/kosebasi-ibb": {
     "genre": "Diğer",
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
-    "rating": 4.0,
-    "reviews": 41,
+    "rating": 4.2,
+    "reviews": 66,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -155,7 +155,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1588,
+    "reviews": 1593,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -163,7 +163,7 @@
     "name": "Öylece Durur Zaman",
     "page": "https://biletinial.com/tr-tr/tiyatro/oylece-durur-zaman?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 613,
+    "reviews": 614,
     "sessions": {}
    },
    "tiyatro/savas-ve-baris-ibb": {
@@ -171,7 +171,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1050,
+    "reviews": 1051,
     "sessions": {}
    },
    "tiyatro/sevgili-yelena-sergeyevna": {
@@ -195,7 +195,7 @@
     "name": "Tartuffe",
     "page": "https://biletinial.com/tr-tr/tiyatro/tartuffe-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1047,
+    "reviews": 1048,
     "sessions": {}
    },
    "tiyatro/yasamak-mi-olmek-mi-ibb": {
@@ -203,7 +203,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 994,
+    "reviews": 1011,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
@@ -211,7 +211,7 @@
     "name": "Yenilmez",
     "page": "https://biletinial.com/tr-tr/tiyatro/yenilmez-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1360,
+    "reviews": 1362,
     "sessions": {}
    },
    "tiyatro/yoldan-cikan-oyun-ibb": {
@@ -224,13 +224,6 @@
    }
   },
   "muammer-karaca": {
-   "egitim/mengu-ertelin-tiyatro-evreninden-figurlerle-serigrafi-atolyesi-atolye-yurutuculeri": {
-    "genre": "Diğer",
-    "name": "\"Mengü Ertel’in Tiyatro Evreni’nden Figürlerle Serigrafi Atölyesi",
-    "page": "https://biletinial.com/tr-tr/egitim/mengu-ertelin-tiyatro-evreninden-figurlerle-serigrafi-atolyesi-atolye-yurutuculeri?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "etkinlik/mengu-ertelin-tiyatro-evreni-sergi-turu": {
     "genre": "Diğer",
     "name": "Mengü Ertel'in Tiyatro Evreni Sergi Turu",
@@ -250,8 +243,8 @@
     "genre": "Diğer",
     "name": "Quartet Dinleti",
     "page": "https://biletinial.com/tr-tr/muzik/quartet-dinleti?cinemaBranchId=40264",
-    "rating": 4.4,
-    "reviews": 11,
+    "rating": 4.5,
+    "reviews": 13,
     "sessions": {}
    },
    "muzik/soylu-melodiler-cagi-duo": {
@@ -274,7 +267,7 @@
     "name": "Herkes Kocama Benziyor",
     "page": "https://biletinial.com/tr-tr/tiyatro/herkes-kocama-benziyor?cinemaBranchId=40264",
     "rating": 4.8,
-    "reviews": 971,
+    "reviews": 976,
     "sessions": {}
    },
    "tiyatro/herkes-yolunda-boa": {
@@ -290,7 +283,7 @@
     "name": "İnziva",
     "page": "https://biletinial.com/tr-tr/tiyatro/inziva-lavean-sanat?cinemaBranchId=40264",
     "rating": 4.8,
-    "reviews": 44,
+    "reviews": 45,
     "sessions": {}
    },
    "tiyatro/kutular": {
@@ -306,7 +299,7 @@
     "name": "Ödenmeyecek Ödemiyoruz!",
     "page": "https://biletinial.com/tr-tr/tiyatro/odenmeyecek-odemiyoruz-fskhne?cinemaBranchId=40264",
     "rating": 4.7,
-    "reviews": 153,
+    "reviews": 157,
     "sessions": {}
    },
    "tiyatro/sen-ne-guzeldin-askimizin-sehri": {
@@ -315,13 +308,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/sen-ne-guzeldin-askimizin-sehri?cinemaBranchId=40264",
     "rating": 4.9,
     "reviews": 14,
-    "sessions": {}
-   },
-   "tiyatro/the-magic-of-kevin-spencer-sihirbaz-gosterisi": {
-    "genre": "Diğer",
-    "name": "The Magic of Kevin Spencer Sihirbaz Gösterisi",
-    "page": "https://biletinial.com/tr-tr/tiyatro/the-magic-of-kevin-spencer-sihirbaz-gosterisi?cinemaBranchId=40264",
-    "reviews": 0,
     "sessions": {}
    },
    "tiyatro/tut-elimden-rovni-tiyatro": {
