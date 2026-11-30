@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-11-29",
- "digest_last": "2026-11-29 akşam",
+ "burs_last": "2026-11-30",
+ "digest_last": "2026-11-30 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1040,
+    "reviews": 1041,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -35,7 +35,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1172,
+    "reviews": 1173,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
