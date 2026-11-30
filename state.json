@@ -35,7 +35,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1173,
+    "reviews": 1174,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -131,7 +131,7 @@
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 66,
+    "reviews": 68,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -286,6 +286,14 @@
     "reviews": 45,
     "sessions": {}
    },
+   "tiyatro/kamyon-tiyatro-oyunu": {
+    "genre": "Dram",
+    "name": "Kamyon",
+    "page": "https://biletinial.com/tr-tr/tiyatro/kamyon-tiyatro-oyunu?cinemaBranchId=40264",
+    "rating": 4.3,
+    "reviews": 7,
+    "sessions": {}
+   },
    "tiyatro/kutular": {
     "genre": "Komedi",
     "name": "Kutular",
@@ -299,7 +307,7 @@
     "name": "Ödenmeyecek Ödemiyoruz!",
     "page": "https://biletinial.com/tr-tr/tiyatro/odenmeyecek-odemiyoruz-fskhne?cinemaBranchId=40264",
     "rating": 4.7,
-    "reviews": 157,
+    "reviews": 158,
     "sessions": {}
    },
    "tiyatro/sen-ne-guzeldin-askimizin-sehri": {
