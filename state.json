@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-11-30",
- "digest_last": "2026-11-30 sabah",
+ "burs_last": "2026-12-01",
+ "digest_last": "2026-12-01 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1041,
+    "reviews": 1043,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -35,7 +35,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1174,
+    "reviews": 1175,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -91,7 +91,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 705,
+    "reviews": 706,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -203,7 +203,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1011,
+    "reviews": 1012,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
@@ -211,7 +211,7 @@
     "name": "Yenilmez",
     "page": "https://biletinial.com/tr-tr/tiyatro/yenilmez-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1362,
+    "reviews": 1363,
     "sessions": {}
    },
    "tiyatro/yoldan-cikan-oyun-ibb": {
