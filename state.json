@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-12-01",
- "digest_last": "2026-12-01 akşam",
+ "burs_last": "2026-12-02",
+ "digest_last": "2026-12-02 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -99,7 +99,7 @@
     "name": "İstanbul Şiirle Buluşuyor - Birden Bire Orhan Veli",
     "page": "https://biletinial.com/tr-tr/tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli?cinemaBranchId=4223",
     "rating": 5.0,
-    "reviews": 21,
+    "reviews": 22,
     "sessions": {}
    },
    "tiyatro/istila-ibb": {
@@ -239,19 +239,19 @@
     "reviews": 0,
     "sessions": {}
    },
-   "muzik/quartet-dinleti": {
-    "genre": "Diğer",
-    "name": "Quartet Dinleti",
-    "page": "https://biletinial.com/tr-tr/muzik/quartet-dinleti?cinemaBranchId=40264",
-    "rating": 4.5,
-    "reviews": 13,
-    "sessions": {}
-   },
    "muzik/soylu-melodiler-cagi-duo": {
     "genre": "Diğer",
     "name": "\"Soylu Melodiler Çağı\" Duo",
     "page": "https://biletinial.com/tr-tr/muzik/soylu-melodiler-cagi-duo?cinemaBranchId=40264",
     "reviews": 0,
+    "sessions": {}
+   },
+   "tiyatro/benim-evim-senin-evin": {
+    "genre": "Diğer",
+    "name": "Benim Evim Senin Evin",
+    "page": "https://biletinial.com/tr-tr/tiyatro/benim-evim-senin-evin?cinemaBranchId=40264",
+    "rating": 4.9,
+    "reviews": 10,
     "sessions": {}
    },
    "tiyatro/en-iyi-ikinci": {
@@ -276,6 +276,14 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/herkes-yolunda-boa?cinemaBranchId=40264",
     "rating": 5.0,
     "reviews": 1,
+    "sessions": {}
+   },
+   "tiyatro/hrisantosu-kim-oldurdu": {
+    "genre": "Dram",
+    "name": "Hrisantos'u Kim Öldürdü?",
+    "page": "https://biletinial.com/tr-tr/tiyatro/hrisantosu-kim-oldurdu?cinemaBranchId=40264",
+    "rating": 4.6,
+    "reviews": 9,
     "sessions": {}
    },
    "tiyatro/inziva-lavean-sanat": {
