@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 894,
+    "reviews": 901,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -51,7 +51,7 @@
     "name": "Gidion'un Düğümü",
     "page": "https://biletinial.com/tr-tr/tiyatro/gidionun-dugumu-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 455,
+    "reviews": 460,
     "sessions": {}
    },
    "tiyatro/gok-kubbe": {
@@ -59,7 +59,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1244,
+    "reviews": 1245,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -67,7 +67,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 646,
+    "reviews": 647,
     "sessions": {}
    },
    "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
@@ -139,15 +139,15 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1204,
+    "reviews": 1211,
     "sessions": {}
    },
    "tiyatro/oksuzler-ibb": {
     "genre": "Diğer",
     "name": "Öksüzler",
     "page": "https://biletinial.com/tr-tr/tiyatro/oksuzler-ibb?cinemaBranchId=4223",
-    "rating": 3.7,
-    "reviews": 26,
+    "rating": 3.6,
+    "reviews": 27,
     "sessions": {}
    },
    "tiyatro/oscar-ibb": {
@@ -203,7 +203,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1013,
+    "reviews": 1014,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
@@ -211,7 +211,7 @@
     "name": "Yenilmez",
     "page": "https://biletinial.com/tr-tr/tiyatro/yenilmez-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1389,
+    "reviews": 1402,
     "sessions": {}
    },
    "tiyatro/yoldan-cikan-oyun-ibb": {
