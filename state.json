@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 905,
+    "reviews": 909,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -46,14 +46,6 @@
     "reviews": 834,
     "sessions": {}
    },
-   "tiyatro/gidionun-dugumu-ibb": {
-    "genre": "Dram",
-    "name": "Gidion'un Düğümü",
-    "page": "https://biletinial.com/tr-tr/tiyatro/gidionun-dugumu-ibb?cinemaBranchId=4223",
-    "rating": 4.7,
-    "reviews": 462,
-    "sessions": {}
-   },
    "tiyatro/gok-kubbe": {
     "genre": "Dram",
     "name": "Gök Kubbe",
@@ -68,14 +60,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
     "reviews": 647,
-    "sessions": {}
-   },
-   "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
-    "genre": "Kara komedi / Hiciv",
-    "name": "Gözlerimi Kaparım Vazifemi Yaparım",
-    "page": "https://biletinial.com/tr-tr/tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb?cinemaBranchId=4223",
-    "rating": 4.7,
-    "reviews": 1678,
     "sessions": {}
    },
    "tiyatro/haramiler": {
@@ -139,15 +123,7 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1215,
-    "sessions": {}
-   },
-   "tiyatro/oksuzler-ibb": {
-    "genre": "Diğer",
-    "name": "Öksüzler",
-    "page": "https://biletinial.com/tr-tr/tiyatro/oksuzler-ibb?cinemaBranchId=4223",
-    "rating": 3.5,
-    "reviews": 34,
+    "reviews": 1217,
     "sessions": {}
    },
    "tiyatro/oscar-ibb": {
@@ -155,7 +131,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1595,
+    "reviews": 1596,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -205,22 +181,6 @@
     "rating": 4.5,
     "reviews": 1014,
     "sessions": {}
-   },
-   "tiyatro/yenilmez-ibb": {
-    "genre": "Kara komedi / Hiciv",
-    "name": "Yenilmez",
-    "page": "https://biletinial.com/tr-tr/tiyatro/yenilmez-ibb?cinemaBranchId=4223",
-    "rating": 4.3,
-    "reviews": 1406,
-    "sessions": {}
-   },
-   "tiyatro/yoldan-cikan-oyun-ibb": {
-    "genre": "Komedi",
-    "name": "Yoldan Çıkan Oyun",
-    "page": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-ibb?cinemaBranchId=4223",
-    "rating": 4.8,
-    "reviews": 1723,
-    "sessions": {}
    }
   },
   "muammer-karaca": {
@@ -249,7 +209,8 @@
     "genre": "Diğer",
     "name": "Doğumunun 150. Yılında Ziya Gökalp",
     "page": "https://biletinial.com/tr-tr/etkinlik/dogumunun-150-yilinda-ziya-gokalp?cinemaBranchId=40264",
-    "reviews": 0,
+    "rating": 5.0,
+    "reviews": 1,
     "sessions": {}
    },
    "etkinlik/mengu-ertelin-tiyatro-evreni-sergi-turu": {
