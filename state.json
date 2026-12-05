@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-05",
- "digest_last": "2026-12-05 sabah",
+ "digest_last": "2026-12-05 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -35,7 +35,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1175,
+    "reviews": 1176,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -147,7 +147,7 @@
     "name": "Öksüzler",
     "page": "https://biletinial.com/tr-tr/tiyatro/oksuzler-ibb?cinemaBranchId=4223",
     "rating": 3.5,
-    "reviews": 33,
+    "reviews": 34,
     "sessions": {}
    },
    "tiyatro/oscar-ibb": {
