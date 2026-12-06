@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-06",
- "digest_last": "2026-12-06 sabah",
+ "digest_last": "2026-12-06 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 914,
+    "reviews": 916,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -123,7 +123,7 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1228,
+    "reviews": 1229,
     "sessions": {}
    },
    "tiyatro/oscar-ibb": {
@@ -202,6 +202,13 @@
     "genre": "Diğer",
     "name": "Tiyatro Evrenine Bir Bakış Serigrafi Baskı Atölyesi",
     "page": "https://biletinial.com/tr-tr/egitim/tiyatro-evrenine-bir-bakis-serigrafi-baski-atolyesi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "etkinlik/direklerarasindan-kantoya-istanbulun-cokkulturlu-sahne-tarihi": {
+    "genre": "Diğer",
+    "name": "Direklerarası’ndan Kanto’ya: İstanbul’un Çokkültürlü Sahne Tarihi",
+    "page": "https://biletinial.com/tr-tr/etkinlik/direklerarasindan-kantoya-istanbulun-cokkulturlu-sahne-tarihi?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
