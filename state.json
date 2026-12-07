@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 917,
+    "reviews": 935,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -59,7 +59,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 647,
+    "reviews": 648,
     "sessions": {}
    },
    "tiyatro/haramiler": {
@@ -83,7 +83,7 @@
     "name": "İstanbul Şiirle Buluşuyor - Birden Bire Orhan Veli",
     "page": "https://biletinial.com/tr-tr/tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli?cinemaBranchId=4223",
     "rating": 5.0,
-    "reviews": 23,
+    "reviews": 24,
     "sessions": {}
    },
    "tiyatro/istila-ibb": {
@@ -115,7 +115,7 @@
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 70,
+    "reviews": 71,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -123,7 +123,7 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1229,
+    "reviews": 1245,
     "sessions": {}
    },
    "tiyatro/oscar-ibb": {
@@ -139,7 +139,7 @@
     "name": "Öylece Durur Zaman",
     "page": "https://biletinial.com/tr-tr/tiyatro/oylece-durur-zaman?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 615,
+    "reviews": 616,
     "sessions": {}
    },
    "tiyatro/savas-ve-baris-ibb": {
@@ -188,13 +188,6 @@
     "genre": "Diğer",
     "name": "Bakkal Studio ile Başka Bir Beyoğlu Kolaj Çalışması",
     "page": "https://biletinial.com/tr-tr/egitim/bakkal-studio-ile-baska-bir-beyoglu-kolaj-calismasi?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/masterclass-stanislavski-oyunculuk-atolyesi-kavramlari-sahnede-sinamak": {
-    "genre": "Diğer",
-    "name": "Masterclass: Stanislavski Oyunculuk Atölyesi – Kavramları Sahnede Sınamak",
-    "page": "https://biletinial.com/tr-tr/egitim/masterclass-stanislavski-oyunculuk-atolyesi-kavramlari-sahnede-sinamak?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -295,14 +288,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/inziva-lavean-sanat?cinemaBranchId=40264",
     "rating": 4.8,
     "reviews": 45,
-    "sessions": {}
-   },
-   "tiyatro/kamyon-tiyatro-oyunu": {
-    "genre": "Dram",
-    "name": "Kamyon",
-    "page": "https://biletinial.com/tr-tr/tiyatro/kamyon-tiyatro-oyunu?cinemaBranchId=40264",
-    "rating": 4.3,
-    "reviews": 7,
     "sessions": {}
    },
    "tiyatro/kutular": {
