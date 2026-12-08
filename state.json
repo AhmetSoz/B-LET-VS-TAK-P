@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-08",
- "digest_last": "2026-12-08 sabah",
+ "digest_last": "2026-12-08 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -213,10 +213,24 @@
     "reviews": 2,
     "sessions": {}
    },
+   "etkinlik/metin-and-arsivinin-izinde-tiyatro-tasvir-geleneksel-seyirlikler": {
+    "genre": "Diğer",
+    "name": "Metin And Arşivinin İzinde: Tiyatro, Tasvir, Geleneksel Seyirlikler",
+    "page": "https://biletinial.com/tr-tr/etkinlik/metin-and-arsivinin-izinde-tiyatro-tasvir-geleneksel-seyirlikler?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
    "muzik/ezgi-koker-sezen-aksu-alaturca-project-konser": {
     "genre": "Diğer",
     "name": "Ezgi Köker \"Sezen Aksu Alaturca Project\" Konser",
     "page": "https://biletinial.com/tr-tr/muzik/ezgi-koker-sezen-aksu-alaturca-project-konser?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "muzik/istanbulda-seb-i-arus-yansimalar": {
+    "genre": "Diğer",
+    "name": "İstanbul'da Şeb-i Arus \"Yansımalar\"",
+    "page": "https://biletinial.com/tr-tr/muzik/istanbulda-seb-i-arus-yansimalar?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -258,12 +272,20 @@
     "reviews": 53,
     "sessions": {}
    },
+   "tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri": {
+    "genre": "Dram",
+    "name": "Fikrinle Yüzleşebilir Misin? Terzi Fikri",
+    "page": "https://biletinial.com/tr-tr/tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri?cinemaBranchId=40264",
+    "rating": 4.8,
+    "reviews": 62,
+    "sessions": {}
+   },
    "tiyatro/herkes-kocama-benziyor": {
     "genre": "Komedi",
     "name": "Herkes Kocama Benziyor",
     "page": "https://biletinial.com/tr-tr/tiyatro/herkes-kocama-benziyor?cinemaBranchId=40264",
     "rating": 4.8,
-    "reviews": 982,
+    "reviews": 983,
     "sessions": {}
    },
    "tiyatro/herkes-yolunda-boa": {
