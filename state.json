@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-09",
- "digest_last": "2026-12-09 sabah",
+ "digest_last": "2026-12-09 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -11,7 +11,7 @@
     "name": "Ağrı Dağı Efsanesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/agri-dagi-efsanesi?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1527,
+    "reviews": 1533,
     "sessions": {}
    },
    "tiyatro/bir-ziyaret-ibb": {
@@ -75,7 +75,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 707,
+    "reviews": 710,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -115,7 +115,7 @@
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 71,
+    "reviews": 75,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -131,7 +131,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1596,
+    "reviews": 1603,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -195,13 +195,6 @@
     "genre": "Diğer",
     "name": "Tiyatro Evrenine Bir Bakış Serigrafi Baskı Atölyesi",
     "page": "https://biletinial.com/tr-tr/egitim/tiyatro-evrenine-bir-bakis-serigrafi-baski-atolyesi?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "etkinlik/direklerarasindan-kantoya-istanbulun-cokkulturlu-sahne-tarihi": {
-    "genre": "Diğer",
-    "name": "Direklerarası’ndan Kanto’ya: İstanbul’un Çokkültürlü Sahne Tarihi",
-    "page": "https://biletinial.com/tr-tr/etkinlik/direklerarasindan-kantoya-istanbulun-cokkulturlu-sahne-tarihi?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -334,6 +327,14 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/sen-ne-guzeldin-askimizin-sehri?cinemaBranchId=40264",
     "rating": 4.9,
     "reviews": 15,
+    "sessions": {}
+   },
+   "tiyatro/soytarilar-tiyatro-oyunu": {
+    "genre": "Komedi",
+    "name": "Soytarılar",
+    "page": "https://biletinial.com/tr-tr/tiyatro/soytarilar-tiyatro-oyunu?cinemaBranchId=40264",
+    "rating": 4.6,
+    "reviews": 65,
     "sessions": {}
    },
    "tiyatro/tut-elimden-rovni-tiyatro": {
