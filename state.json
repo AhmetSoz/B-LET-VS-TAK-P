@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-11",
- "digest_last": "2026-12-11 sabah",
+ "digest_last": "2026-12-11 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -11,7 +11,7 @@
     "name": "Ağrı Dağı Efsanesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/agri-dagi-efsanesi?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1584,
+    "reviews": 1586,
     "sessions": {}
    },
    "tiyatro/bir-ziyaret-ibb": {
@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1067,
+    "reviews": 1069,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -115,7 +115,7 @@
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 104,
+    "reviews": 105,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -131,7 +131,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1631,
+    "reviews": 1632,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -171,7 +171,7 @@
     "name": "Tartuffe",
     "page": "https://biletinial.com/tr-tr/tiyatro/tartuffe-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1074,
+    "reviews": 1075,
     "sessions": {}
    },
    "tiyatro/yasamak-mi-olmek-mi-ibb": {
@@ -191,6 +191,55 @@
     "reviews": 0,
     "sessions": {}
    },
+   "egitim/bakkal-studio-ile-gelecegimden-bir-sahne-vision-board-atolyesi": {
+    "genre": "Diğer",
+    "name": "Bakkal Studio ile Geleceğimden Bir Sahne \"Vision Board\" Atölyesi",
+    "page": "https://biletinial.com/tr-tr/egitim/bakkal-studio-ile-gelecegimden-bir-sahne-vision-board-atolyesi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "egitim/bakkal-studio-ile-hic-oynanmamis-bir-oyunun-afisi": {
+    "genre": "Diğer",
+    "name": "Bakkal Studio ile Hiç Oynanmamış Bir Oyunun Afişi",
+    "page": "https://biletinial.com/tr-tr/egitim/bakkal-studio-ile-hic-oynanmamis-bir-oyunun-afisi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "egitim/cocuk-atolyesi-minyatur-sahne-tasarimi": {
+    "genre": "Diğer",
+    "name": "Çocuk Atölyesi: Minyatür Sahne Tasarımı",
+    "page": "https://biletinial.com/tr-tr/egitim/cocuk-atolyesi-minyatur-sahne-tasarimi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "egitim/cocuk-atolyesi-tiyatro-bileti-tasarimi": {
+    "genre": "Diğer",
+    "name": "Çocuk Atölyesi: Tiyatro Bileti Tasarımı",
+    "page": "https://biletinial.com/tr-tr/egitim/cocuk-atolyesi-tiyatro-bileti-tasarimi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "egitim/gecmisten-gunumuze-temsil-mucadele-ve-beden-dramaturjisi": {
+    "genre": "Diğer",
+    "name": "Geçmişten Günümüze Temsil, Mücadele ve Beden Dramaturjisi",
+    "page": "https://biletinial.com/tr-tr/egitim/gecmisten-gunumuze-temsil-mucadele-ve-beden-dramaturjisi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "egitim/masterclass-sahnede-hakikat-ve-eylem": {
+    "genre": "Diğer",
+    "name": "Masterclass: Sahnede Hakikat ve Eylem \"Stanislavski'nin Fiziksel Eylemler Yöntemi\"",
+    "page": "https://biletinial.com/tr-tr/egitim/masterclass-sahnede-hakikat-ve-eylem?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "egitim/sahneyi-tek-basina-ormek": {
+    "genre": "Diğer",
+    "name": "Sahneyi Tek Başına Örmek: Geleneksel Anlatıdan Günümüz Solo Performanslarına",
+    "page": "https://biletinial.com/tr-tr/egitim/sahneyi-tek-basina-ormek?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
    "egitim/tiyatro-evrenine-bir-bakis-serigrafi-baski-atolyesi": {
     "genre": "Diğer",
     "name": "Tiyatro Evrenine Bir Bakış Serigrafi Baskı Atölyesi",
@@ -206,17 +255,17 @@
     "reviews": 2,
     "sessions": {}
    },
-   "etkinlik/metin-and-arsivinin-izinde-tiyatro-tasvir-geleneksel-seyirlikler": {
-    "genre": "Diğer",
-    "name": "Metin And Arşivinin İzinde: Tiyatro, Tasvir, Geleneksel Seyirlikler",
-    "page": "https://biletinial.com/tr-tr/etkinlik/metin-and-arsivinin-izinde-tiyatro-tasvir-geleneksel-seyirlikler?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "muzik/ezgi-koker-sezen-aksu-alaturca-project-konser": {
     "genre": "Diğer",
     "name": "Ezgi Köker \"Sezen Aksu Alaturca Project\" Konser",
     "page": "https://biletinial.com/tr-tr/muzik/ezgi-koker-sezen-aksu-alaturca-project-konser?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
+   "muzik/ibb-oda-muzigi-toplulugu-yuzyillik-ezgiler": {
+    "genre": "Diğer",
+    "name": "İBB Oda Müziği Topluluğu \"Yüzyıllık Ezgiler\"",
+    "page": "https://biletinial.com/tr-tr/muzik/ibb-oda-muzigi-toplulugu-yuzyillik-ezgiler?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -227,12 +276,20 @@
     "reviews": 0,
     "sessions": {}
    },
+   "muzik/yayli-dinleti": {
+    "genre": "Diğer",
+    "name": "Yaylı Dinleti",
+    "page": "https://biletinial.com/tr-tr/muzik/yayli-dinleti?cinemaBranchId=40264",
+    "rating": 5.0,
+    "reviews": 2,
+    "sessions": {}
+   },
    "tiyatro/ayni-seylerin-oyunu": {
     "genre": "Komedi",
     "name": "Aynı Şeylerin Oyunu",
     "page": "https://biletinial.com/tr-tr/tiyatro/ayni-seylerin-oyunu?cinemaBranchId=40264",
-    "rating": 3.4,
-    "reviews": 27,
+    "rating": 3.3,
+    "reviews": 28,
     "sessions": {}
    },
    "tiyatro/benim-evim-senin-evin": {
