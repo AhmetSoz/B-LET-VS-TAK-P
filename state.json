@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-12-11",
- "digest_last": "2026-12-11 akşam",
+ "burs_last": "2026-12-12",
+ "digest_last": "2026-12-12 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -11,7 +11,7 @@
     "name": "Ağrı Dağı Efsanesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/agri-dagi-efsanesi?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1586,
+    "reviews": 1598,
     "sessions": {}
    },
    "tiyatro/bir-ziyaret-ibb": {
@@ -27,7 +27,7 @@
     "name": "Cadı Kazanı",
     "page": "https://biletinial.com/tr-tr/tiyatro/cadi-kazani-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1069,
+    "reviews": 1074,
     "sessions": {}
    },
    "tiyatro/fosforlu-cevriye-ibb": {
@@ -75,7 +75,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 719,
+    "reviews": 720,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -114,8 +114,8 @@
     "genre": "Diğer",
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
-    "rating": 4.3,
-    "reviews": 105,
+    "rating": 4.2,
+    "reviews": 112,
     "sessions": {}
    },
    "tiyatro/maviydi-bisikletim-ibb": {
@@ -131,7 +131,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1632,
+    "reviews": 1636,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -155,7 +155,7 @@
     "name": "Sevgili Yelena Sergeyevna",
     "page": "https://biletinial.com/tr-tr/tiyatro/sevgili-yelena-sergeyevna?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 539,
+    "reviews": 543,
     "sessions": {}
    },
    "tiyatro/sivrisinekler-ibb": {
@@ -171,7 +171,7 @@
     "name": "Tartuffe",
     "page": "https://biletinial.com/tr-tr/tiyatro/tartuffe-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1075,
+    "reviews": 1079,
     "sessions": {}
    },
    "tiyatro/yasamak-mi-olmek-mi-ibb": {
@@ -289,7 +289,7 @@
     "name": "Aynı Şeylerin Oyunu",
     "page": "https://biletinial.com/tr-tr/tiyatro/ayni-seylerin-oyunu?cinemaBranchId=40264",
     "rating": 3.3,
-    "reviews": 28,
+    "reviews": 32,
     "sessions": {}
    },
    "tiyatro/benim-evim-senin-evin": {
@@ -346,14 +346,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/hrisantosu-kim-oldurdu?cinemaBranchId=40264",
     "rating": 4.6,
     "reviews": 9,
-    "sessions": {}
-   },
-   "tiyatro/kutular": {
-    "genre": "Komedi",
-    "name": "Kutular",
-    "page": "https://biletinial.com/tr-tr/tiyatro/kutular?cinemaBranchId=40264",
-    "rating": 5.0,
-    "reviews": 1,
     "sessions": {}
    },
    "tiyatro/miss-turkey": {
