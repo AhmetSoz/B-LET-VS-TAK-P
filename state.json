@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-12-12",
- "digest_last": "2026-12-13 sabah",
+ "burs_last": "2026-12-13",
+ "digest_last": "2026-12-13 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -174,13 +174,6 @@
     "genre": "Diğer",
     "name": "Sahneyi Tek Başına Örmek: Geleneksel Anlatıdan Günümüz Solo Performanslarına",
     "page": "https://biletinial.com/tr-tr/egitim/sahneyi-tek-basina-ormek?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/tiyatro-evrenine-bir-bakis-serigrafi-baski-atolyesi": {
-    "genre": "Diğer",
-    "name": "Tiyatro Evrenine Bir Bakış Serigrafi Baskı Atölyesi",
-    "page": "https://biletinial.com/tr-tr/egitim/tiyatro-evrenine-bir-bakis-serigrafi-baski-atolyesi?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
