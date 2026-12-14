@@ -94,14 +94,6 @@
     "reviews": 1246,
     "sessions": {}
    },
-   "tiyatro/oylece-durur-zaman": {
-    "genre": "Dram",
-    "name": "Öylece Durur Zaman",
-    "page": "https://biletinial.com/tr-tr/tiyatro/oylece-durur-zaman?cinemaBranchId=4223",
-    "rating": 4.4,
-    "reviews": 616,
-    "sessions": {}
-   },
    "tiyatro/savas-ve-baris-ibb": {
     "genre": "Dram",
     "name": "Savaş ve Barış",
@@ -163,13 +155,6 @@
     "reviews": 0,
     "sessions": {}
    },
-   "egitim/masterclass-sahnede-hakikat-ve-eylem": {
-    "genre": "Diğer",
-    "name": "Masterclass: Sahnede Hakikat ve Eylem \"Stanislavski'nin Fiziksel Eylemler Yöntemi\"",
-    "page": "https://biletinial.com/tr-tr/egitim/masterclass-sahnede-hakikat-ve-eylem?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "egitim/sahneyi-tek-basina-ormek": {
     "genre": "Diğer",
     "name": "Sahneyi Tek Başına Örmek: Geleneksel Anlatıdan Günümüz Solo Performanslarına",
@@ -223,14 +208,6 @@
     "reviews": 10,
     "sessions": {}
    },
-   "tiyatro/en-iyi-ikinci": {
-    "genre": "Komedi",
-    "name": "En İyi İkinci",
-    "page": "https://biletinial.com/tr-tr/tiyatro/en-iyi-ikinci?cinemaBranchId=40264",
-    "rating": 4.8,
-    "reviews": 53,
-    "sessions": {}
-   },
    "tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri": {
     "genre": "Dram",
     "name": "Fikrinle Yüzleşebilir Misin? Terzi Fikri",
@@ -251,8 +228,8 @@
     "genre": "Komedi",
     "name": "Herkes Kocama Benziyor",
     "page": "https://biletinial.com/tr-tr/tiyatro/herkes-kocama-benziyor?cinemaBranchId=40264",
-    "rating": 4.8,
-    "reviews": 986,
+    "rating": 4.9,
+    "reviews": 987,
     "sessions": {}
    },
    "tiyatro/herkes-yolunda-boa": {
