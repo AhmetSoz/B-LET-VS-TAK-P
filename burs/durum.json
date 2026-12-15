@@ -20,7 +20,7 @@
         "In case we are wrong, please correct it, so that you will see deadlines and requirements that apply specifically to you.",
         "Svalbard & Jan Mayen"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-11-28"
     },
@@ -32,7 +32,7 @@
         "Already a scholarship holder?",
         "You can choose from an ever-growing number of programmes taught in English, covering all higher education fields at all degrees offered by the most renowned Hungarian universities.",
         "As a Stipendium Hungaricum scholarship holder you will be able to focus on your academic advancement, as all your tuition fees will be covered, and your accommodation costs will be supported as well.",
-        "Application is closed for the 2026/27 academic year.",
+        "Application is open for the 2027/28 academic year !",
         "For more information check out the call for applications or our news.",
         "CALL FOR APPLICATIONS",
         "Mission of the Stipendium Hungaricum scholarship programme",
@@ -43,9 +43,9 @@
         "Our database provides information about study programmes in English and in other foreign languages, offered by Hungarian higher education institutions.",
         "Not consenting or withdrawing consent, may adversely affect certain features and functions."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
-      "changed": "2026-12-12"
+      "changed": "2026-12-15"
     },
     "https://abdigm.meb.gov.tr/": {
       "lines": [
@@ -116,7 +116,7 @@
         "This scholarship is only offered at the Postgraduate Masters Studies.",
         "2026 © Ministry of Higher Education Malaysia"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -150,7 +150,7 @@
         "English Program in Korea(EPIK)",
         "Scholarship Information"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-12-11"
     },
@@ -206,7 +206,7 @@
         "After the interview, according to the overall final assigned score, a shortlist of scholarship candidates will be proposed to the EMA Executive Committee to select the scholarship awardees.",
         "Scholarship recipients are responsible for bearing all additional costs associated with the EMA programme and they should ensure they have sufficient funds available to carry out their studies and pay for rent and living costs in Venice and in the second semester."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-12-11"
     },
@@ -229,7 +229,7 @@
         "Application deadline:",
         "1 March 2027"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-12-01"
     },
@@ -254,7 +254,7 @@
         "Applicants who are not selected will not receive additional notification.",
         "Hayriye Tuğba Öztürk 2026-02-11T15:43:19+03:00"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -283,7 +283,7 @@
         "Application Procedures",
         "Cost and Funding"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -334,7 +334,7 @@
         "Applying for VISA is a student’s responsibility exclusively .",
         "In particular, certain data of the scholarship holders and non-scholarship holders is shared with the Agency and treated according to this privacy statement"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-11-03"
     },
@@ -524,7 +524,7 @@
         "The programme encouraged us to think critically, to use analytical thinking.",
         "In particular, certain data of the scholarships holders and non-scholarship holders is shared with the Agency and treated accordingly to this privacy statement ."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-11-28"
     },
@@ -681,11 +681,12 @@
         "TOEFL veya IELTS sınavlarının tavsiye edilen puan aralıkları için ABD’deki ilgi duyulan üniversite ve programın web sitesinin incelenmesi tavsiye edilmektedir."
       ],
       "checked": "2026-12-12",
-      "errors": 2,
+      "errors": 3,
       "changed": null
     },
     "https://www.unipd.it/en/padua-international-excellence-scholarship-programme": {
       "lines": [
+        "Padua International Excellence Scholarship Programme | Università di Padova",
         "Admissions Master's Degree Courses Multi-site campus",
         "Padua International Excellence Scholarship Programme",
         "The University of Padova offers up to 73 scholarships dedicated to brilliant international students who wish to attend an English-taught first-cycle/Bachelor's degree course or master's degree .",
@@ -709,10 +710,9 @@
         "In the event of the scholarship being revoked, you will be required to return the installments you may have already received.",
         "For information: Global Engagement Office - Admissions and Welcome Unit - Contact us",
         "Detailed information on the Padua International Excellence scholarships are available in the Call for application.",
-        "Call for applications (334.62KB)",
-        "Padua International Excellence Scholarship Programme | Università di Padova"
+        "Call for applications (334.62KB)"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-12-04"
     },
@@ -727,20 +727,20 @@
         "If you have any doubts, check the application process to follow.",
         "Please note that the following information is only a summary, you will find the complete details and deadlines for admission in the official call for applications .",
         "Admission requirements",
-        "Pending the update of the Course’s academic regulations, the curricular requirements in the admission call/notice are expressed with reference to the ‘old’ scientific-disciplinary sectors (SSDs).",
         "You can apply, and possibly register for the programme, even if you have not yet obtained your first cycle degree (for students enrolled in an Italian first cycle degree: if you have registered at least 150 CFU/ECTS in your career by the deadline of the intake you are applying to - see Section 4.1).",
-        "The degree must in any case be obtained by 31/12/2026; otherwise, any registration will be cancelled.",
+        "The degree must in any case be obtained by 31/12/2027; otherwise, any registration will be cancelled.",
         "Knowledge of the English language",
         "English language skills are also required to CEFR level B2.",
-        "The English language requirement is be satisfied through on of the following options:",
-        "IELTS Academic B2 (5.5-7.0)",
+        "The English language requirement can be satisfied through on of the following options",
+        "a) Holding one of the following English proficiency certificates:",
+        "IELTS Academic/General Training B2 (5.5-7.0)",
         "Cambridge English Language Assessment FCE (B2 First)",
         "TOEFL Internet-based (iBT) B2 (72-94)",
-        "Pearson Edexcel - Test of English Academic (PTE Academic) GSE 59 or higher.",
+        "Pearson Edexcel - Test of English Academic (PTE Academic) score 59 or higher.",
         "Pearson English International Certificate B2",
         "Oxford Test of English B2",
-        "A full Higher education in English (certified by the Academic Institution issuing",
-        "Nationality of an English-speaking country (Official Language).",
+        "c) Applicants with full higher education in English (certified by the Academic Institution issuing the BA).",
+        "d) Nationality of an English-speaking country (Official Language).",
         "The programme is offered in English , so applicants are not required to proof Italian language skills for admission purposes.",
         "Scholarships, exemptions and incentives",
         "Depending on your financial circumstances, merit or specific requirements, you may be able to apply for a reduction or exemption of the enrolment fee.",
@@ -759,12 +759,18 @@
         "The qualification you declare you possess at the admission stage will be checked by the International Student Administration Office of the relevant campus after you have applied for enrolment and submitted originals of all the necessary documents .",
         "The personal preparation background will be evaluated on a case-by-case basis by the appointed I-CONTACT Evaluation Committee based on the documents submitted in the application:",
         "How to apply",
-        "Submit your application by uploading all the required documents in PDF format and information.",
+        "Click on \" Admission application \", select \"Second Cycle Degree Programme\" and select the programme named \"International Cooperation on Human Rights and Intercultural Heritage\".",
+        "Submit your application by uploading all the required documents and information.",
         "Carefully read the Admission Notice for details on the required documents and information.",
-        "During the application procedure, you are required to indicate whether you are applying for Curriculum A or Curriculum B: this choice is binding for your enrolment in the programme.",
+        "During the application procedure, you are required to indicate whether you are applying for Curriculum A or Curriculum B: this choice is binding for your enrolment in the programme .",
         "If you wish to apply to both curricula (A and B), you will have to indicate this choice in the application.",
+        "Admitted candidates who applied for both curricula may request a change to the curriculum assigned by the Committee only in exceptional and duly justified circumstances.",
+        "The duly justified request must be submitted by the admitted candidate no later than October 29, 2027 , by sending an email to icontact.info@unibo.it from their institutional University of Bologna email address ( name.surname@studio.unibo.it ).",
         "The maximum sum of criteria A), B), C) is 100 points and it determines the score of your application.",
         "You are admitted to I-CONTACT if the total score of your application is 70 points or higher.",
+        "If the sum of criteria A), B) and C) falls below the set threshold for admission (70 points or higher):",
+        "from 60 to 69 points : you could be invited to sit an interview aimed at clarifying certain aspects of your application (academic path and curriculum).",
+        "less than 60 points : The application does not meet the admission requirements; the result of your application is non-admitted .",
         "Please check the Admission Notice for details on admission requirements, assessment and selection criteria.",
         "When - Intakes and deadlines",
         "For specific dates, please refer to the Admission Notice.",
@@ -815,11 +821,11 @@
         "for CUP offices in Bologna , the registration form for non-EU citizens (in Italian) [.pdf 967 KB] ; read the example with instructions in English [.pdf 659 KB] on how to fill in the form.",
         "View the call",
         "Call for application to the Degree Programme",
-        "Admission Notice for applications a.y. 2026/2027"
+        "Admission Notice for applications A.Y. 2027 / 28"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
-      "changed": null
+      "changed": "2026-12-15"
     },
     "https://corsi.unibo.it/2cycle/InternationalCooperation/notice-board": {
       "lines": [
@@ -830,11 +836,12 @@
         "Bando di concorso per l’assegnazione a studenti e studentesse fuori sede di contributi per le spese sanitarie – Iscritti a.a. 2026/2027",
         "Deadline: 17 dic 2026, 15:00",
         "Check the scholarships, exemptions, incentives, and upcoming calls for applications.",
-        "Go to the university's call for applications website"
+        "Go to the university's call for applications website",
+        "You can apply by 23 December 2026."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
-      "changed": "2026-11-26"
+      "changed": "2026-12-15"
     },
     "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2210-yurt-ici-yuksek-lisans-burs-programlari": {
       "lines": [
@@ -889,7 +896,7 @@
         "paragraph-id--2029"
       ],
       "checked": "2026-12-07",
-      "errors": 7,
+      "errors": 8,
       "changed": null
     },
     "https://www.tev.org.tr/burs/tr/26/abd-ve-bati-avrupa-burslari": {
@@ -972,7 +979,7 @@
         "Yurt Dışı Burslarımız",
         "Mezun Bursiyerlerle İletişim"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-11-20"
     },
@@ -988,7 +995,7 @@
         "In October 2014, Prof.",
         "Olympic Bid: The race won't begin until after September 26"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1005,7 +1012,7 @@
         "This entails research topic selection, developing research problems and questions, literature review and preparation of research ethics applications.",
         "Not consenting or withdrawing consent, may adversely affect certain features and functions."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-12-03"
     },
@@ -1074,7 +1081,7 @@
         "Find other scholarships",
         "You may be eligible to apply for other scholarship programmes."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1241,7 +1248,7 @@
         "The recipient is responsible for ensuring that the email address provided in the application is correct.",
         "The scholarship must then be accepted or declined within the deadline stated in the offer."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1251,7 +1258,7 @@
         "Participation cost & Scholarships",
         "How to apply"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1293,7 +1300,7 @@
         "Applications for self funded students the fifth cohort are open until May 15, 2026 – 11 pm CET",
         "Participation cost & Scholarships"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1341,7 +1348,7 @@
         "The transmission of information via the Internet is not completely secure and therefore HYGEIA Consortium cannot guarantee the security of data sent to the HYGEIA Consortium electronically and transmission of such data is therefore entirely at your own risk.",
         "In particular, certain data of the scholarship holders (students and scholars), non-scholarship holders and reserve list candidates is shared with the Agency through the EACEA Mobility Tool and treated according to the following privacy statement ."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": "2026-11-24"
     },
@@ -1357,7 +1364,7 @@
         "Students with a double nationality must specify the nationality under which they submit their scholarship application.",
         "Students with disabilities (e.g. long-term physical, mental, intellectual or sensory impairments) can apply for additional funding for as special needs provided by the Erasmus Mundus programme of the European Union."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1376,7 +1383,7 @@
         "Shortlisted applications, subject to their areas of studies, will be reviewed by one of the following two Selection Panels comprising experts in the relevant board areas:",
         "Copyright © Research Grants Council, University Grants Committee."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1385,7 +1392,7 @@
         "Başvuru Koşulları ve Bilim Sınavı Tarihleri // 2025-2026",
         "TÜM DUYURULAR"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1429,7 +1436,7 @@
         "In case we are wrong, please correct it, so that you will see deadlines and requirements that apply specifically to you.",
         "Svalbard & Jan Mayen"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1446,7 +1453,7 @@
         "Interns may work in a variety of settings, including geriatric services in hospitals, nursing homes, research laboratories of the partner HEIs or associated partners, or with policy makers.",
         "Master’s graduates will be able to work as qualified professionals by designing and applying preventing and therapeutic interventions in either the clinical (Hospital geriatric departments) or socio-healthcare fields (public services for older adults and nursing homes)."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1484,7 +1491,7 @@
         "-Türkiye Bursları hakkında bilgi almak için linki tıklayınız: https://turkiyeburslari.gov.tr/tr",
         "Her program için Uluslararası öğrenci kontenjanı açıp açmama kararı ve sayısı her akademik dönemde enstitülerce belirlenmekte ve ilanla duyurulmaktadır."
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1492,7 +1499,7 @@
       "lines": [
         "7549f6f4777b9119cbcf276b7b82394d21e4701d"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1554,7 +1561,7 @@
         "İlgili mevzuatlarda ve çağrı duyurusunda belirtilmeyen özel durumlarda, GYK kararları uygulanır.",
         "Araştırma Burs ve Destekleri Grup Koordinatörlüğü"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1680,7 +1687,7 @@
         "FAQ for interested applicants and for academic supervisors",
         "More about «FAQ for interested applicants and for academic supervisors»"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1728,7 +1735,7 @@
         "We need your consent to use OpenStreetMap.",
         "Activate OpenStreetMap"
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-15",
       "errors": 0,
       "changed": null
     },
@@ -1839,63 +1846,63 @@
         "Ya da sınav sonrası adresinize ulaşan orijinal sınav sonuç belgenizi online başvuru paketinize, başvuru formunun \"Score Reports\" sekmesinden elektronik olarak ekleyebilirsiniz."
       ],
       "checked": "2026-12-12",
-      "errors": 2,
+      "errors": 3,
       "changed": null
     }
   },
   "announcements": {
     "MEB ABDİGM (yabancı devlet bursları)": [
-      "https://abdigm.meb.gov.tr/www/misir-hukmeti-egyaid-burslari/icerik/2847",
-      "https://abdigm.meb.gov.tr/www/pakistan-hukmeti-gift-universitesi-lisans-ve-lisansustu-bursu/icerik/2910",
-      "https://abdigm.meb.gov.tr/www/cin-hukmetinin-islam-isbirligi-teskilati-uyesi-ulke-vatandaslarina-sundugu-burs-programi/icerik/2911",
-      "https://abdigm.meb.gov.tr/www/misir-hukmeti-burslari-2026-2027/icerik/2900",
       "https://abdigm.meb.gov.tr/www/brezilya-yuksek-lisans-ve-doktora-burslari/icerik/2845",
+      "https://abdigm.meb.gov.tr/www/brezilya-hukmeti-lisansustu-ve-doktora-bursu/icerik/2891",
+      "https://abdigm.meb.gov.tr/www/misir-hukmeti-burslari-2026-2027/icerik/2900",
+      "https://abdigm.meb.gov.tr/www/belarus-hukmeti-bursu-2027-2028/icerik/2878",
+      "https://abdigm.meb.gov.tr/www/birlesik-krallik-chevening-yuksek-lisans-burs-programi/icerik/2862",
+      "https://abdigm.meb.gov.tr/www/ozbekistan-hukmet-bursu-2026-2027/icerik/2854",
+      "https://abdigm.meb.gov.tr/www/misir-hukmeti-egyaid-burslari/icerik/2847",
       "https://abdigm.meb.gov.tr/www/sincan-uygur-ozerk-bolgesi-hukmet-bursu/icerik/2894",
       "https://abdigm.meb.gov.tr/www/taskent-orta-asya-cevre-ve-iklim-degisikligi-calismalari-universitesi-bursu/icerik/2857",
-      "https://abdigm.meb.gov.tr/www/brezilya-hukmeti-lisansustu-ve-doktora-bursu/icerik/2891",
-      "https://abdigm.meb.gov.tr/www/birlesik-krallik-chevening-yuksek-lisans-burs-programi/icerik/2862",
+      "https://abdigm.meb.gov.tr/www/cin-hukmetinin-islam-isbirligi-teskilati-uyesi-ulke-vatandaslarina-sundugu-burs-programi/icerik/2911",
       "https://abdigm.meb.gov.tr/www/cin-hukumeti-bursu-2027-2028-duyurusu/icerik/2898",
-      "https://abdigm.meb.gov.tr/www/japonya-hukmeti-bursu-2027-mext-yuksek-lisans-bursu/icerik/2860",
-      "https://abdigm.meb.gov.tr/www/belarus-hukmeti-bursu-2027-2028/icerik/2878",
-      "https://abdigm.meb.gov.tr/www/ozbekistan-hukmet-bursu-2026-2027/icerik/2854"
+      "https://abdigm.meb.gov.tr/www/pakistan-hukmeti-gift-universitesi-lisans-ve-lisansustu-bursu/icerik/2910",
+      "https://abdigm.meb.gov.tr/www/japonya-hukmeti-bursu-2027-mext-yuksek-lisans-bursu/icerik/2860"
     ],
     "MEB YYEGM (YLSY)": [
-      "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205/tr",
       "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-tercih-tablosu-guncelleme/icerik/1207/tr",
       "https://yyegm.meb.gov.tr/www/yurt-disinda-gorevlendirilecek-ogretmenler-ve-okutmanlar-icin-basvuru-kilavuzu/icerik/1209/tr",
-      "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205",
-      "https://yyegm.meb.gov.tr/www/yurt-disinda-gorevlendirilecek-ogretmenler-ve-okutmanlar-icin-basvuru-kilavuzu/icerik/1208/tr"
+      "https://yyegm.meb.gov.tr/www/yurt-disinda-gorevlendirilecek-ogretmenler-ve-okutmanlar-icin-basvuru-kilavuzu/icerik/1208/tr",
+      "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205/tr",
+      "https://yyegm.meb.gov.tr/www/2026-yili-1416-burslari-basvuru-ve-tercih-kilavuzu/icerik/1205"
     ],
     "Fulbright Türkiye": [
       "https://www.fulbright.org.tr/turk-vatandaslarina-verilen-burslar"
     ],
     "Global Campus of Human Rights (insan hakları yüksek lisansları)": [
-      "https://www.gchumanrights.org/masters-programmes/gc-central-asia/",
-      "https://elearning.gchumanrights.org/courses/course-v1:gchumanrights+RTEC+2026/about",
-      "https://www.gchumanrights.org/masters-programmes/gc-caucasus/",
-      "https://www.gchumanrights.org/masters-programmes/",
-      "https://www.gchumanrights.org/masters-programmes/gc-south-east-europe/",
-      "https://www.gchumanrights.org/masters-programmes/gc-arab-world/",
+      "https://www.gchumanrights.org/masters-programmes/gc-africa/",
       "https://www.gchumanrights.org/masters-programmes/gc-asia-pacific/%20",
+      "https://www.gchumanrights.org/masters-programmes/gc-central-asia/",
       "https://www.gchumanrights.org/masters-programmes/gc-europe/",
-      "https://www.gchumanrights.org/masters-programmes/gc-africa/"
+      "https://www.gchumanrights.org/masters-programmes/gc-south-east-europe/",
+      "https://www.gchumanrights.org/masters-programmes/gc-caucasus/",
+      "https://www.gchumanrights.org/masters-programmes/gc-arab-world/",
+      "https://elearning.gchumanrights.org/courses/course-v1:gchumanrights+RTEC+2026/about",
+      "https://www.gchumanrights.org/masters-programmes/"
     ],
     "Campus France Türkiye": [
-      "https://www.turquie.campusfrance.org/fr/candidatures-2027-en-licence-2eme-et-3eme-annees-but-et-master",
-      "https://www.turquie.campusfrance.org/fr/annonce-importante-1",
-      "https://www.turquie.campusfrance.org/fr/candidatures-2027-pour-la-licence-1ere-annee-en-universite-et-pour-les-niveaux-licencemaster-en",
-      "https://etudesenfrance.diplomatie.gouv.fr/ ",
-      "https://www.turquie.campusfrance.org/fr/presentation-en-ligne-sur-les-candidatures-en-licence-2eme-et-3eme-annees-en-but-et-en-master",
       "https://www.turquie.campusfrance.org/fr/agenda/presentation-en-ligne-sur-les-candidatures-en-licence-2eme-et-3eme-annees-en-but-et-en",
-      "https://www.turquie.campusfrance.org/fr/programme-de-bourses-de-recherche-prestij-0"
+      "https://www.turquie.campusfrance.org/fr/candidatures-2027-pour-la-licence-1ere-annee-en-universite-et-pour-les-niveaux-licencemaster-en",
+      "https://www.turquie.campusfrance.org/fr/candidatures-2027-en-licence-2eme-et-3eme-annees-but-et-master",
+      "https://www.turquie.campusfrance.org/fr/programme-de-bourses-de-recherche-prestij-0",
+      "https://www.turquie.campusfrance.org/fr/presentation-en-ligne-sur-les-candidatures-en-licence-2eme-et-3eme-annees-en-but-et-en-master",
+      "https://www.turquie.campusfrance.org/fr/annonce-importante-1",
+      "https://etudesenfrance.diplomatie.gouv.fr/ "
     ],
     "Padova Üniversitesi burslar": [
-      "https://www.unipd.it/en/borse-studio-contribuzione",
       "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
-      "https://www.unipd.it/en/borse-studio-maeci",
+      "https://www.unipd.it/en/borse-studio-dipartimenti",
       "https://www.unipd.it/en/sgss-bando-internazionali",
       "https://www.unipd.it/en/bandi-gara-contratti",
-      "https://www.unipd.it/en/borse-studio-dipartimenti"
+      "https://www.unipd.it/en/borse-studio-contribuzione",
+      "https://www.unipd.it/en/borse-studio-maeci"
     ],
     "TÜBİTAK e-BİDEB (açık burs programları)": [
       "http://www.tubitak.gov.tr/bideb/2210"
@@ -1968,7 +1975,7 @@
   ],
   "last_weekly": "2026-W51",
   "weekly_mailed": "2026-W51",
-  "last_run": "2026-12-14",
+  "last_run": "2026-12-15",
   "send_now_requested": "2026-11-08T16:00+03:00",
   "catalogue_scanned": 229,
   "sh_courses": [
