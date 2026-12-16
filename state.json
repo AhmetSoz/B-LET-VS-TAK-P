@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-16",
- "digest_last": "2026-12-16 sabah",
+ "digest_last": "2026-12-16 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 835,
+    "reviews": 836,
     "sessions": {}
    },
    "tiyatro/gok-kubbe": {
@@ -99,7 +99,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1053,
+    "reviews": 1055,
     "sessions": {}
    },
    "tiyatro/sivrisinekler-ibb": {
@@ -107,7 +107,7 @@
     "name": "Sivrisinekler",
     "page": "https://biletinial.com/tr-tr/tiyatro/sivrisinekler-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 391,
+    "reviews": 393,
     "sessions": {}
    },
    "tiyatro/yasamak-mi-olmek-mi-ibb": {
@@ -134,6 +134,13 @@
     "reviews": 0,
     "sessions": {}
    },
+   "egitim/cibali-karakolundan-ses-tiyatrosuna-bir-kentin-sahne-mirasi": {
+    "genre": "Diğer",
+    "name": "Cibali Karakolu’ndan Ses Tiyatrosu’na: Bir Kentin Sahne Mirası Moderatör: Gülin Dede, Konuşmacılar: Şebnem Sönmez & Yavuz Pekman",
+    "page": "https://biletinial.com/tr-tr/egitim/cibali-karakolundan-ses-tiyatrosuna-bir-kentin-sahne-mirasi?cinemaBranchId=40264",
+    "reviews": 0,
+    "sessions": {}
+   },
    "egitim/cocuk-atolyesi-minyatur-sahne-tasarimi": {
     "genre": "Diğer",
     "name": "Çocuk Atölyesi: Minyatür Sahne Tasarımı",
@@ -145,13 +152,6 @@
     "genre": "Diğer",
     "name": "Çocuk Atölyesi: Tiyatro Bileti Tasarımı",
     "page": "https://biletinial.com/tr-tr/egitim/cocuk-atolyesi-tiyatro-bileti-tasarimi?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/gecmisten-gunumuze-temsil-mucadele-ve-beden-dramaturjisi": {
-    "genre": "Diğer",
-    "name": "Geçmişten Günümüze Temsil, Mücadele ve Beden Dramaturjisi",
-    "page": "https://biletinial.com/tr-tr/egitim/gecmisten-gunumuze-temsil-mucadele-ve-beden-dramaturjisi?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -177,13 +177,6 @@
     "reviews": 0,
     "sessions": {}
    },
-   "muzik/istanbulda-seb-i-arus-yansimalar": {
-    "genre": "Diğer",
-    "name": "İstanbul'da Şeb-i Arus \"Yansımalar\"",
-    "page": "https://biletinial.com/tr-tr/muzik/istanbulda-seb-i-arus-yansimalar?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "muzik/yayli-trio": {
     "genre": "Diğer",
     "name": "Yaylı Trio",
@@ -195,8 +188,8 @@
     "genre": "Komedi",
     "name": "Aynı Şeylerin Oyunu",
     "page": "https://biletinial.com/tr-tr/tiyatro/ayni-seylerin-oyunu?cinemaBranchId=40264",
-    "rating": 3.4,
-    "reviews": 34,
+    "rating": 3.1,
+    "reviews": 42,
     "sessions": {}
    },
    "tiyatro/benim-evim-senin-evin": {
@@ -263,6 +256,14 @@
     "reviews": 160,
     "sessions": {}
    },
+   "tiyatro/peranin-kadinlari": {
+    "genre": "Müzikal",
+    "name": "Pera’nın Kadınları",
+    "page": "https://biletinial.com/tr-tr/tiyatro/peranin-kadinlari?cinemaBranchId=40264",
+    "rating": 5.0,
+    "reviews": 4,
+    "sessions": {}
+   },
    "tiyatro/sen-ne-guzeldin-askimizin-sehri": {
     "genre": "Dram",
     "name": "Sen Ne Güzeldin Aşkımızın Şehri",
@@ -276,7 +277,7 @@
     "name": "Sherlock Holmes Baskerville'lerin Köpeği",
     "page": "https://biletinial.com/tr-tr/tiyatro/sherlock-holmes-?cinemaBranchId=40264",
     "rating": 4.6,
-    "reviews": 233,
+    "reviews": 235,
     "sessions": {}
    },
    "tiyatro/soytarilar-tiyatro-oyunu": {
