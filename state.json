@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-12-15",
- "digest_last": "2026-12-15 akşam",
+ "burs_last": "2026-12-16",
+ "digest_last": "2026-12-16 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -184,12 +184,11 @@
     "reviews": 0,
     "sessions": {}
    },
-   "muzik/yayli-dinleti": {
+   "muzik/yayli-trio": {
     "genre": "Diğer",
-    "name": "Yaylı Dinleti",
-    "page": "https://biletinial.com/tr-tr/muzik/yayli-dinleti?cinemaBranchId=40264",
-    "rating": 5.0,
-    "reviews": 5,
+    "name": "Yaylı Trio",
+    "page": "https://biletinial.com/tr-tr/muzik/yayli-trio?cinemaBranchId=40264",
+    "reviews": 0,
     "sessions": {}
    },
    "tiyatro/ayni-seylerin-oyunu": {
@@ -240,12 +239,12 @@
     "reviews": 1,
     "sessions": {}
    },
-   "tiyatro/hrisantosu-kim-oldurdu": {
-    "genre": "Dram",
-    "name": "Hrisantos'u Kim Öldürdü?",
-    "page": "https://biletinial.com/tr-tr/tiyatro/hrisantosu-kim-oldurdu?cinemaBranchId=40264",
+   "tiyatro/kocamin-karisi-tiyatro-oyunu": {
+    "genre": "Komedi",
+    "name": "Kocamın Karısı",
+    "page": "https://biletinial.com/tr-tr/tiyatro/kocamin-karisi-tiyatro-oyunu?cinemaBranchId=40264",
     "rating": 4.6,
-    "reviews": 9,
+    "reviews": 82,
     "sessions": {}
    },
    "tiyatro/miss-turkey": {
@@ -277,7 +276,7 @@
     "name": "Sherlock Holmes Baskerville'lerin Köpeği",
     "page": "https://biletinial.com/tr-tr/tiyatro/sherlock-holmes-?cinemaBranchId=40264",
     "rating": 4.6,
-    "reviews": 230,
+    "reviews": 233,
     "sessions": {}
    },
    "tiyatro/soytarilar-tiyatro-oyunu": {
