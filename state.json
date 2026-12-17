@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-17",
- "digest_last": "2026-12-17 sabah",
+ "digest_last": "2026-12-17 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 846,
+    "reviews": 849,
     "sessions": {}
    },
    "tiyatro/gok-kubbe": {
@@ -35,7 +35,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1256,
+    "reviews": 1258,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -51,7 +51,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1153,
+    "reviews": 1155,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -91,7 +91,7 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1252,
+    "reviews": 1253,
     "sessions": {}
    },
    "tiyatro/savas-ve-baris-ibb": {
@@ -99,7 +99,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1060,
+    "reviews": 1062,
     "sessions": {}
    },
    "tiyatro/sivrisinekler-ibb": {
@@ -170,13 +170,6 @@
     "reviews": 2,
     "sessions": {}
    },
-   "muzik/ibb-oda-muzigi-toplulugu-yuzyillik-ezgiler": {
-    "genre": "Diğer",
-    "name": "İBB Oda Müziği Topluluğu \"Yüzyıllık Ezgiler\"",
-    "page": "https://biletinial.com/tr-tr/muzik/ibb-oda-muzigi-toplulugu-yuzyillik-ezgiler?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "muzik/yayli-trio": {
     "genre": "Diğer",
     "name": "Yaylı Trio",
@@ -214,6 +207,14 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/havva?cinemaBranchId=40264",
     "rating": 4.7,
     "reviews": 37,
+    "sessions": {}
+   },
+   "tiyatro/her-seyden-once-hicbir-yerde": {
+    "genre": "Komedi",
+    "name": "Her Şeyden Önce Hiçbir Yerde",
+    "page": "https://biletinial.com/tr-tr/tiyatro/her-seyden-once-hicbir-yerde?cinemaBranchId=40264",
+    "rating": 5.0,
+    "reviews": 12,
     "sessions": {}
    },
    "tiyatro/herkes-kocama-benziyor": {
