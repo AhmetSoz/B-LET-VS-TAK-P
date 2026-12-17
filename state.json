@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-16",
- "digest_last": "2026-12-16 akşam",
+ "digest_last": "2026-12-17 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 836,
+    "reviews": 846,
     "sessions": {}
    },
    "tiyatro/gok-kubbe": {
@@ -35,7 +35,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1245,
+    "reviews": 1256,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -51,7 +51,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1142,
+    "reviews": 1153,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -91,7 +91,7 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1246,
+    "reviews": 1252,
     "sessions": {}
    },
    "tiyatro/savas-ve-baris-ibb": {
@@ -99,7 +99,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1055,
+    "reviews": 1060,
     "sessions": {}
    },
    "tiyatro/sivrisinekler-ibb": {
@@ -107,7 +107,7 @@
     "name": "Sivrisinekler",
     "page": "https://biletinial.com/tr-tr/tiyatro/sivrisinekler-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 393,
+    "reviews": 396,
     "sessions": {}
    },
    "tiyatro/yasamak-mi-olmek-mi-ibb": {
