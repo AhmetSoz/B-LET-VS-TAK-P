@@ -51,7 +51,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1155,
+    "reviews": 1156,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -170,13 +170,6 @@
     "reviews": 2,
     "sessions": {}
    },
-   "muzik/yayli-trio": {
-    "genre": "Diğer",
-    "name": "Yaylı Trio",
-    "page": "https://biletinial.com/tr-tr/muzik/yayli-trio?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "tiyatro/ayni-seylerin-oyunu": {
     "genre": "Komedi",
     "name": "Aynı Şeylerin Oyunu",
@@ -215,14 +208,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/her-seyden-once-hicbir-yerde?cinemaBranchId=40264",
     "rating": 5.0,
     "reviews": 12,
-    "sessions": {}
-   },
-   "tiyatro/herkes-kocama-benziyor": {
-    "genre": "Komedi",
-    "name": "Herkes Kocama Benziyor",
-    "page": "https://biletinial.com/tr-tr/tiyatro/herkes-kocama-benziyor?cinemaBranchId=40264",
-    "rating": 4.8,
-    "reviews": 988,
     "sessions": {}
    },
    "tiyatro/herkes-yolunda-boa": {
