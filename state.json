@@ -345,14 +345,6 @@
     "reviews": 12,
     "sessions": {}
    },
-   "tiyatro/herkes-yolunda-boa": {
-    "genre": "Dram",
-    "name": "Herkes Yolunda",
-    "page": "https://biletinial.com/tr-tr/tiyatro/herkes-yolunda-boa?cinemaBranchId=40264",
-    "rating": 5.0,
-    "reviews": 1,
-    "sessions": {}
-   },
    "tiyatro/kocamin-karisi-tiyatro-oyunu": {
     "genre": "Komedi",
     "name": "Kocamın Karısı",
@@ -432,8 +424,11 @@
     "sessions": {}
    },
    "tiyatro/yan-rol": {
+    "genre": "Komedi",
     "name": "Yan Rol",
     "page": "https://biletinial.com/tr-tr/tiyatro/yan-rol?cinemaBranchId=40264",
+    "rating": 4.8,
+    "reviews": 467,
     "sessions": {}
    }
   }
