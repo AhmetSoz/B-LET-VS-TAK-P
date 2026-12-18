@@ -1,6 +1,6 @@
 {
- "burs_last": "2026-12-17",
- "digest_last": "2026-12-17 akşam",
+ "burs_last": "2026-12-18",
+ "digest_last": "2026-12-18 sabah",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -27,7 +27,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 849,
+    "reviews": 850,
     "sessions": {}
    },
    "tiyatro/gok-kubbe": {
@@ -51,7 +51,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1156,
+    "reviews": 1158,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -91,7 +91,7 @@
     "name": "Maviydi Bisikletim",
     "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1253,
+    "reviews": 1255,
     "sessions": {}
    },
    "tiyatro/savas-ve-baris-ibb": {
@@ -191,7 +191,7 @@
     "name": "Fikrinle Yüzleşebilir Misin? Terzi Fikri",
     "page": "https://biletinial.com/tr-tr/tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri?cinemaBranchId=40264",
     "rating": 4.8,
-    "reviews": 62,
+    "reviews": 64,
     "sessions": {}
    },
    "tiyatro/havva": {
