@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 938,
+    "reviews": 939,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -326,7 +326,7 @@
     "name": "Fikrinle Yüzleşebilir Misin? Terzi Fikri",
     "page": "https://biletinial.com/tr-tr/tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri?cinemaBranchId=40264",
     "rating": 4.8,
-    "reviews": 64,
+    "reviews": 65,
     "sessions": {}
    },
    "tiyatro/havva": {
@@ -429,6 +429,11 @@
     "name": "When Will It End? - Ne Zaman Bitecek?",
     "page": "https://biletinial.com/tr-tr/tiyatro/when-will-it-end?cinemaBranchId=40264",
     "reviews": 0,
+    "sessions": {}
+   },
+   "tiyatro/yan-rol": {
+    "name": "Yan Rol",
+    "page": "https://biletinial.com/tr-tr/tiyatro/yan-rol?cinemaBranchId=40264",
     "sessions": {}
    }
   }
