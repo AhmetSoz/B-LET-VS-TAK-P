@@ -50,7 +50,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 861,
+    "reviews": 854,
     "sessions": {}
    },
    "tiyatro/gidionun-dugumu-ibb": {
@@ -66,7 +66,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1267,
+    "reviews": 1262,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -90,7 +90,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1176,
+    "reviews": 1172,
     "sessions": {}
    },
    "tiyatro/hayalinin-hayali": {
@@ -149,14 +149,6 @@
     "reviews": 139,
     "sessions": {}
    },
-   "tiyatro/maviydi-bisikletim-ibb": {
-    "genre": "Diğer",
-    "name": "Maviydi Bisikletim",
-    "page": "https://biletinial.com/tr-tr/tiyatro/maviydi-bisikletim-ibb?cinemaBranchId=4223",
-    "rating": 4.8,
-    "reviews": 1267,
-    "sessions": {}
-   },
    "tiyatro/oksuzler-ibb": {
     "genre": "Diğer",
     "name": "Öksüzler",
@@ -210,7 +202,7 @@
     "name": "Sivrisinekler",
     "page": "https://biletinial.com/tr-tr/tiyatro/sivrisinekler-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 400,
+    "reviews": 398,
     "sessions": {}
    },
    "tiyatro/tartuffe-ibb": {
@@ -322,13 +314,6 @@
     "genre": "Diğer",
     "name": "Oyundan Önce!",
     "page": "https://biletinial.com/tr-tr/egitim/oyundan-once?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/sahneyi-tek-basina-ormek": {
-    "genre": "Diğer",
-    "name": "Sahneyi Tek Başına Örmek: Geleneksel Anlatıdan Günümüz Solo Performanslarına",
-    "page": "https://biletinial.com/tr-tr/egitim/sahneyi-tek-basina-ormek?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -453,14 +438,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/peranin-kadinlari?cinemaBranchId=40264",
     "rating": 5.0,
     "reviews": 4,
-    "sessions": {}
-   },
-   "tiyatro/sen-ne-guzeldin-askimizin-sehri": {
-    "genre": "Dram",
-    "name": "Sen Ne Güzeldin Aşkımızın Şehri",
-    "page": "https://biletinial.com/tr-tr/tiyatro/sen-ne-guzeldin-askimizin-sehri?cinemaBranchId=40264",
-    "rating": 4.9,
-    "reviews": 15,
     "sessions": {}
    },
    "tiyatro/sherlock-holmes-": {
