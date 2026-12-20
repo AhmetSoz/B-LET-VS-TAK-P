@@ -1,7 +1,10 @@
 {
  "burs_last": "2026-12-20",
  "digest_last": "2026-12-20 akşam",
- "failures": {},
+ "failures": {
+  "ibb-sehir-tiyatrolari": 1,
+  "muammer-karaca": 1
+ },
  "notified": {},
  "reminded": {},
  "sources": {
