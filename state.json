@@ -1,10 +1,7 @@
 {
  "burs_last": "2026-12-20",
  "digest_last": "2026-12-20 akşam",
- "failures": {
-  "ibb-sehir-tiyatrolari": 1,
-  "muammer-karaca": 1
- },
+ "failures": {},
  "notified": {},
  "reminded": {},
  "sources": {
@@ -14,7 +11,7 @@
     "name": "Ağrı Dağı Efsanesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/agri-dagi-efsanesi?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1660,
+    "reviews": 1663,
     "sessions": {}
    },
    "tiyatro/bir-ziyaret-ibb": {
@@ -53,7 +50,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 875,
+    "reviews": 898,
     "sessions": {}
    },
    "tiyatro/gidionun-dugumu-ibb": {
@@ -69,7 +66,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1294,
+    "reviews": 1295,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -93,7 +90,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1231,
+    "reviews": 1233,
     "sessions": {}
    },
    "tiyatro/hayalinin-hayali": {
@@ -189,7 +186,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1086,
+    "reviews": 1102,
     "sessions": {}
    },
    "tiyatro/sevgili-yelena-sergeyevna": {
@@ -205,7 +202,7 @@
     "name": "Sivrisinekler",
     "page": "https://biletinial.com/tr-tr/tiyatro/sivrisinekler-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 400,
+    "reviews": 403,
     "sessions": {}
    },
    "tiyatro/tartuffe-ibb": {
@@ -245,7 +242,7 @@
     "name": "Yoldan Çıkan Oyun",
     "page": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1803,
+    "reviews": 1804,
     "sessions": {}
    }
   },
@@ -261,13 +258,6 @@
     "genre": "Diğer",
     "name": "Bakkal Studio ile 2027'nin Tiyatro Afişi! Atölyesi",
     "page": "https://biletinial.com/tr-tr/egitim/bakkal-studio-ile-2027nin-tiyatro-afisi-atolyesi?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/cibali-karakolundan-ses-tiyatrosuna-bir-kentin-sahne-mirasi": {
-    "genre": "Diğer",
-    "name": "Cibali Karakolu’ndan Ses Tiyatrosu’na: Bir Kentin Sahne Mirası Moderatör: Gülin Dede, Konuşmacılar: Şebnem Sönmez & Yavuz Pekman",
-    "page": "https://biletinial.com/tr-tr/egitim/cibali-karakolundan-ses-tiyatrosuna-bir-kentin-sahne-mirasi?cinemaBranchId=40264",
     "reviews": 0,
     "sessions": {}
    },
@@ -354,7 +344,7 @@
     "name": "Yaylı Dinleti",
     "page": "https://biletinial.com/tr-tr/muzik/yayli-dinleti?cinemaBranchId=40264",
     "rating": 5.0,
-    "reviews": 9,
+    "reviews": 10,
     "sessions": {}
    },
    "tiyatro/ayni-seylerin-oyunu": {
@@ -411,14 +401,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/miss-turkey?cinemaBranchId=40264",
     "rating": 4.8,
     "reviews": 53,
-    "sessions": {}
-   },
-   "tiyatro/odenmeyecek-odemiyoruz-fskhne": {
-    "genre": "Komedi",
-    "name": "Ödenmeyecek Ödemiyoruz!",
-    "page": "https://biletinial.com/tr-tr/tiyatro/odenmeyecek-odemiyoruz-fskhne?cinemaBranchId=40264",
-    "rating": 4.7,
-    "reviews": 160,
     "sessions": {}
    },
    "tiyatro/peranin-kadinlari": {
