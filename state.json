@@ -50,7 +50,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 898,
+    "reviews": 899,
     "sessions": {}
    },
    "tiyatro/gidionun-dugumu-ibb": {
@@ -186,7 +186,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1103,
+    "reviews": 1104,
     "sessions": {}
    },
    "tiyatro/sevgili-yelena-sergeyevna": {
@@ -361,6 +361,14 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/benim-evim-senin-evin?cinemaBranchId=40264",
     "rating": 4.9,
     "reviews": 10,
+    "sessions": {}
+   },
+   "tiyatro/fareler-ve-insanlar-ortak": {
+    "genre": "Dram",
+    "name": "Fareler ve İnsanlar",
+    "page": "https://biletinial.com/tr-tr/tiyatro/fareler-ve-insanlar-ortak?cinemaBranchId=40264",
+    "rating": 4.6,
+    "reviews": 98,
     "sessions": {}
    },
    "tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri": {
