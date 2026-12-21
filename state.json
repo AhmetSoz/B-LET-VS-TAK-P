@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-21",
- "digest_last": "2026-12-21 sabah",
+ "digest_last": "2026-12-21 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -275,13 +275,6 @@
     "reviews": 0,
     "sessions": {}
    },
-   "egitim/masterclass-sahnede-hakikat-ve-eylem": {
-    "genre": "Diğer",
-    "name": "Masterclass: Sahnede Hakikat ve Eylem \"Stanislavski'nin Fiziksel Eylemler Yöntemi\"",
-    "page": "https://biletinial.com/tr-tr/egitim/masterclass-sahnede-hakikat-ve-eylem?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "egitim/mengu-ertelin-tiyatro-evreni-sergi-turu-": {
     "genre": "Diğer",
     "name": "Mengü Ertel'in Tiyatro Evreni Sergi Turu",
@@ -441,13 +434,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/tesekkur-ederim-kizim?cinemaBranchId=40264",
     "rating": 4.9,
     "reviews": 10,
-    "sessions": {}
-   },
-   "tiyatro/tut-elimden-rovni-tiyatro": {
-    "genre": "Dram",
-    "name": "Tut Elimden Rovni",
-    "page": "https://biletinial.com/tr-tr/tiyatro/tut-elimden-rovni-tiyatro?cinemaBranchId=40264",
-    "reviews": 0,
     "sessions": {}
    },
    "tiyatro/when-will-it-end": {
