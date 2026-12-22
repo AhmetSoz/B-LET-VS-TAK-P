@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-22",
- "digest_last": "2026-12-22 sabah",
+ "digest_last": "2026-12-22 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -50,7 +50,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 900,
+    "reviews": 904,
     "sessions": {}
    },
    "tiyatro/gidionun-dugumu-ibb": {
@@ -66,7 +66,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1295,
+    "reviews": 1301,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -90,7 +90,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1233,
+    "reviews": 1236,
     "sessions": {}
    },
    "tiyatro/hayalinin-hayali": {
@@ -146,7 +146,7 @@
     "name": "Köşebaşı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kosebasi-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 139,
+    "reviews": 140,
     "sessions": {}
    },
    "tiyatro/oksuzler-ibb": {
@@ -170,7 +170,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1679,
+    "reviews": 1680,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -186,7 +186,7 @@
     "name": "Savaş ve Barış",
     "page": "https://biletinial.com/tr-tr/tiyatro/savas-ve-baris-ibb?cinemaBranchId=4223",
     "rating": 4.2,
-    "reviews": 1104,
+    "reviews": 1108,
     "sessions": {}
    },
    "tiyatro/sevgili-yelena-sergeyevna": {
@@ -234,7 +234,7 @@
     "name": "Yenilmez",
     "page": "https://biletinial.com/tr-tr/tiyatro/yenilmez-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1438,
+    "reviews": 1439,
     "sessions": {}
    },
    "tiyatro/yoldan-cikan-oyun-ibb": {
@@ -242,7 +242,7 @@
     "name": "Yoldan Çıkan Oyun",
     "page": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1804,
+    "reviews": 1805,
     "sessions": {}
    }
   },
@@ -393,7 +393,7 @@
     "name": "Kocamın Karısı",
     "page": "https://biletinial.com/tr-tr/tiyatro/kocamin-karisi-tiyatro-oyunu?cinemaBranchId=40264",
     "rating": 4.6,
-    "reviews": 94,
+    "reviews": 95,
     "sessions": {}
    },
    "tiyatro/miss-turkey": {
@@ -425,7 +425,7 @@
     "name": "Soytarılar",
     "page": "https://biletinial.com/tr-tr/tiyatro/soytarilar-tiyatro-oyunu?cinemaBranchId=40264",
     "rating": 4.6,
-    "reviews": 67,
+    "reviews": 68,
     "sessions": {}
    },
    "tiyatro/tesekkur-ederim-kizim": {
