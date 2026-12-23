@@ -130,7 +130,7 @@
     "name": "Kahvaltıya Kalsana",
     "page": "https://biletinial.com/tr-tr/tiyatro/kahvaltiya-kalsana?cinemaBranchId=4223",
     "rating": 3.9,
-    "reviews": 604,
+    "reviews": 605,
     "sessions": {}
    },
    "tiyatro/kopek-kalbi-ibb": {
@@ -247,13 +247,6 @@
    }
   },
   "muammer-karaca": {
-   "egitim/1908-sokak-ve-sahnenin-isiginda-politik-tiyatro": {
-    "genre": "Diğer",
-    "name": "1908: Sokak ve Sahnenin Işığında Politik Tiyatro",
-    "page": "https://biletinial.com/tr-tr/egitim/1908-sokak-ve-sahnenin-isiginda-politik-tiyatro?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "egitim/bakkal-studio-ile-2027nin-tiyatro-afisi-atolyesi": {
     "genre": "Diğer",
     "name": "Bakkal Studio ile 2027'nin Tiyatro Afişi! Atölyesi",
@@ -463,14 +456,6 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/tesekkur-ederim-kizim?cinemaBranchId=40264",
     "rating": 4.9,
     "reviews": 10,
-    "sessions": {}
-   },
-   "tiyatro/when-will-it-end": {
-    "genre": "Diğer",
-    "name": "When Will It End? - Ne Zaman Bitecek?",
-    "page": "https://biletinial.com/tr-tr/tiyatro/when-will-it-end?cinemaBranchId=40264",
-    "rating": 4.8,
-    "reviews": 5,
     "sessions": {}
    },
    "tiyatro/yan-rol": {
