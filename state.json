@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 962,
+    "reviews": 978,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -50,7 +50,7 @@
     "name": "Geçmişin Gölgesi",
     "page": "https://biletinial.com/tr-tr/tiyatro/gecmisin-golgesi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 905,
+    "reviews": 907,
     "sessions": {}
    },
    "tiyatro/gidionun-dugumu-ibb": {
@@ -90,7 +90,7 @@
     "name": "Haramiler",
     "page": "https://biletinial.com/tr-tr/tiyatro/haramiler?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1236,
+    "reviews": 1239,
     "sessions": {}
    },
    "tiyatro/hayalinin-hayali": {
@@ -106,7 +106,7 @@
     "name": "İkinci Perdenin Başı",
     "page": "https://biletinial.com/tr-tr/tiyatro/ikinci-perdenin-basi-ibb?cinemaBranchId=4223",
     "rating": 4.6,
-    "reviews": 736,
+    "reviews": 737,
     "sessions": {}
    },
    "tiyatro/istanbul-siirle-bulusuyor-birden-bire-orhan-veli": {
@@ -121,8 +121,8 @@
     "genre": "Diğer",
     "name": "İstila",
     "page": "https://biletinial.com/tr-tr/tiyatro/istila-ibb?cinemaBranchId=4223",
-    "rating": 4.3,
-    "reviews": 9,
+    "rating": 4.4,
+    "reviews": 11,
     "sessions": {}
    },
    "tiyatro/kahvaltiya-kalsana": {
@@ -170,7 +170,7 @@
     "name": "Oscar",
     "page": "https://biletinial.com/tr-tr/tiyatro/oscar-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 1680,
+    "reviews": 1682,
     "sessions": {}
    },
    "tiyatro/oylece-durur-zaman": {
@@ -261,13 +261,6 @@
     "reviews": 0,
     "sessions": {}
    },
-   "egitim/karaca-cikmazindan-istanbulun-sahnelerine": {
-    "genre": "Diğer",
-    "name": "Karaca Çıkmazı’ndan İstanbul’un Sahnelerine",
-    "page": "https://biletinial.com/tr-tr/egitim/karaca-cikmazindan-istanbulun-sahnelerine?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "egitim/mengu-ertelin-tiyatro-evreni-sergi-turu-": {
     "genre": "Diğer",
     "name": "Mengü Ertel'in Tiyatro Evreni Sergi Turu",
@@ -347,7 +340,7 @@
     "name": "Fareler ve İnsanlar",
     "page": "https://biletinial.com/tr-tr/tiyatro/fareler-ve-insanlar-ortak?cinemaBranchId=40264",
     "rating": 4.6,
-    "reviews": 100,
+    "reviews": 101,
     "sessions": {}
    },
    "tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri": {
