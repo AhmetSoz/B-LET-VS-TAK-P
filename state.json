@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-26",
- "digest_last": "2026-12-26 sabah",
+ "digest_last": "2026-12-26 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -42,7 +42,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1212,
+    "reviews": 1217,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -58,7 +58,7 @@
     "name": "Gidion'un Düğümü",
     "page": "https://biletinial.com/tr-tr/tiyatro/gidionun-dugumu-ibb?cinemaBranchId=4223",
     "rating": 4.7,
-    "reviews": 469,
+    "reviews": 470,
     "sessions": {}
    },
    "tiyatro/gok-kubbe": {
@@ -66,7 +66,7 @@
     "name": "Gök Kubbe",
     "page": "https://biletinial.com/tr-tr/tiyatro/gok-kubbe?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 1303,
+    "reviews": 1305,
     "sessions": {}
    },
    "tiyatro/golge-tiyatro-oyunu-ibb": {
@@ -74,7 +74,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.3,
-    "reviews": 662,
+    "reviews": 668,
     "sessions": {}
    },
    "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
@@ -122,7 +122,7 @@
     "name": "İstila",
     "page": "https://biletinial.com/tr-tr/tiyatro/istila-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 16,
+    "reviews": 17,
     "sessions": {}
    },
    "tiyatro/kahvaltiya-kalsana": {
@@ -226,7 +226,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1045,
+    "reviews": 1049,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
@@ -247,27 +247,6 @@
    }
   },
   "muammer-karaca": {
-   "egitim/bakkal-studio-ile-2027nin-tiyatro-afisi-atolyesi": {
-    "genre": "Diğer",
-    "name": "Bakkal Studio ile 2027'nin Tiyatro Afişi! Atölyesi",
-    "page": "https://biletinial.com/tr-tr/egitim/bakkal-studio-ile-2027nin-tiyatro-afisi-atolyesi?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/cocuk-atolyesi-masal-canlandirma": {
-    "genre": "Diğer",
-    "name": "Çocuk Atölyesi: Masal Canlandırma",
-    "page": "https://biletinial.com/tr-tr/egitim/cocuk-atolyesi-masal-canlandirma?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "egitim/mengu-ertelin-tiyatro-evreni-sergi-turu-": {
-    "genre": "Diğer",
-    "name": "Mengü Ertel'in Tiyatro Evreni Sergi Turu",
-    "page": "https://biletinial.com/tr-tr/egitim/mengu-ertelin-tiyatro-evreni-sergi-turu-?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "egitim/tipografi-ile-afis-tasarimi-atolyesi": {
     "genre": "Diğer",
     "name": "Tipografi ile Afiş Tasarımı Atölyesi",
