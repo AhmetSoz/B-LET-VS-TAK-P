@@ -19,7 +19,7 @@
     "name": "Bir Ziyaret",
     "page": "https://biletinial.com/tr-tr/tiyatro/bir-ziyaret-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 1008,
+    "reviews": 1013,
     "sessions": {}
    },
    "tiyatro/cadi-kazani-ibb": {
@@ -42,7 +42,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1234,
+    "reviews": 1237,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -226,7 +226,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1064,
+    "reviews": 1067,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
@@ -247,20 +247,6 @@
    }
   },
   "muammer-karaca": {
-   "muzik/grup-gundogarken-hal-ve-gidis-bsmk": {
-    "genre": "Diğer",
-    "name": "Grup Gündoğarken Hal ve Gidiş",
-    "page": "https://biletinial.com/tr-tr/muzik/grup-gundogarken-hal-ve-gidis-bsmk?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
-   "muzik/muzigin-romani-sohbet-ve-muzik": {
-    "genre": "Diğer",
-    "name": "Müziğin Romanı - Sohbet ve Müzik",
-    "page": "https://biletinial.com/tr-tr/muzik/muzigin-romani-sohbet-ve-muzik?cinemaBranchId=40264",
-    "reviews": 0,
-    "sessions": {}
-   },
    "muzik/vibe": {
     "genre": "Diğer",
     "name": "VIBE",
