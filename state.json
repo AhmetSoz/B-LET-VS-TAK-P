@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-30",
- "digest_last": "2026-12-30 sabah",
+ "digest_last": "2026-12-30 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -42,7 +42,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1255,
+    "reviews": 1258,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -121,8 +121,8 @@
     "genre": "Diğer",
     "name": "İstila",
     "page": "https://biletinial.com/tr-tr/tiyatro/istila-ibb?cinemaBranchId=4223",
-    "rating": 4.6,
-    "reviews": 22,
+    "rating": 4.4,
+    "reviews": 25,
     "sessions": {}
    },
    "tiyatro/kahvaltiya-kalsana": {
@@ -130,7 +130,7 @@
     "name": "Kahvaltıya Kalsana",
     "page": "https://biletinial.com/tr-tr/tiyatro/kahvaltiya-kalsana?cinemaBranchId=4223",
     "rating": 3.9,
-    "reviews": 653,
+    "reviews": 658,
     "sessions": {}
    },
    "tiyatro/kopek-kalbi-ibb": {
@@ -226,7 +226,7 @@
     "name": "Yaşamak mı, Yoksa Ölmek mi",
     "page": "https://biletinial.com/tr-tr/tiyatro/yasamak-mi-olmek-mi-ibb?cinemaBranchId=4223",
     "rating": 4.5,
-    "reviews": 1083,
+    "reviews": 1084,
     "sessions": {}
    },
    "tiyatro/yenilmez-ibb": {
