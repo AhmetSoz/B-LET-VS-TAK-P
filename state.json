@@ -1,6 +1,6 @@
 {
  "burs_last": "2026-12-31",
- "digest_last": "2026-12-31 sabah",
+ "digest_last": "2026-12-31 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -74,7 +74,7 @@
     "name": "Gölge",
     "page": "https://biletinial.com/tr-tr/tiyatro/golge-tiyatro-oyunu-ibb?cinemaBranchId=4223",
     "rating": 4.4,
-    "reviews": 695,
+    "reviews": 699,
     "sessions": {}
    },
    "tiyatro/gozlerimi-kaparim-vazifemi-yaparim-ibb": {
@@ -284,6 +284,13 @@
     "page": "https://biletinial.com/tr-tr/tiyatro/fikrinle-yuzlesebilir-misin-terzi-fikri?cinemaBranchId=40264",
     "rating": 4.7,
     "reviews": 72,
+    "sessions": {}
+   },
+   "tiyatro/harika-seyler-listesi-ggnypm": {
+    "genre": "Komedi",
+    "name": "Harika Şeyler Listesi",
+    "page": "https://biletinial.com/tr-tr/tiyatro/harika-seyler-listesi-ggnypm?cinemaBranchId=40264",
+    "reviews": 0,
     "sessions": {}
    },
    "tiyatro/havva": {
