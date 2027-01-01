@@ -1,6 +1,6 @@
 {
  "burs_last": "2027-01-01",
- "digest_last": "2027-01-01 sabah",
+ "digest_last": "2027-01-01 akşam",
  "failures": {},
  "notified": {},
  "reminded": {},
@@ -42,7 +42,7 @@
     "name": "Fosforlu Cevriye",
     "page": "https://biletinial.com/tr-tr/tiyatro/fosforlu-cevriye-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1277,
+    "reviews": 1278,
     "sessions": {}
    },
    "tiyatro/gecmisin-golgesi-ibb": {
@@ -242,7 +242,7 @@
     "name": "Yoldan Çıkan Oyun",
     "page": "https://biletinial.com/tr-tr/tiyatro/yoldan-cikan-oyun-ibb?cinemaBranchId=4223",
     "rating": 4.8,
-    "reviews": 1806,
+    "reviews": 1807,
     "sessions": {}
    }
   },
